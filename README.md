@@ -6,6 +6,6 @@
 <div style="display:flex;align-items:center;">
   <img src="./assets/html.png" alt="html" width="50" style="border-radius:100px;">
   <img src="./assets/css.png" alt="html" width="50" style="border-radius:100px;">
-  <img src="./assets/js.png" alt="html" width="50" style="border-radius:100px;object-fit:cover;">
+  <img src="./assets/js.png" alt="html" width="45" style="border-radius:100px;object-fit:cover;">
   <img src="./assets/bootstrap.png" alt="html" width="50" style="border-radius:100px;">
 </div>
