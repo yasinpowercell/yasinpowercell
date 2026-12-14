@@ -9,6 +9,7 @@
   <img src="./assets/js.png" alt="html" width="45" style="border-radius:100px;object-fit:cover;">
   <img src="./assets/bootstrap.png" alt="html" width="50" style="border-radius:100px;">
 </div>
+### front-end
 [![HTML](https://img.shields.io/badge/HTML-E34F26?style=flat-square&logo=html5&logoColor=white)](https://developer.mozilla.org/en-US/docs/Web/HTML)
 [![CSS](https://img.shields.io/badge/CSS-1572B6?style=flat-square&logo=css&logoColor=white)](https://developer.mozilla.org/en-US/docs/Web/CSS)
 [![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)](https://developer.mozilla.org/en-US/docs/Web/JavaScript)
