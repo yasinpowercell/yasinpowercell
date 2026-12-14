@@ -8,6 +8,7 @@
   <img src="./assets/css.png" alt="html" width="50" style="border-radius:100px;">
   <img src="./assets/js.png" alt="html" width="45" style="border-radius:100px;object-fit:cover;">
   <img src="./assets/bootstrap.png" alt="html" width="50" style="border-radius:100px;">
+  <img src="./assets/img1.png" alt="html" width="50" style="border-radius:100px;">
 </div>
 ### front-end
 [![HTML](https://img.shields.io/badge/HTML-E34F26?style=flat-square&logo=html5&logoColor=white)](https://developer.mozilla.org/en-US/docs/Web/HTML)
