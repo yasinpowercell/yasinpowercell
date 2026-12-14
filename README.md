@@ -1,7 +1,7 @@
 ## Hi there 👋
 <img width="1983" height="793" alt="1000152145 png" src="https://github.com/user-attachments/assets/40b87afc-1ea9-47ab-9d3e-6c0da0a6d030" />
 <h2>About me:</h2>
-<p></p>
+<p>I am Yasin Aliabadi, a Front-End Developer and undergraduate student, constantly striving to enhance my skills and grow professionally in the field of programming.</p>
 <h2>My skills:</h2>
 <div style="display:flex;align-items:center;">
   <img src="./assets/html.png" alt="html" width="50" style="border-radius:100px;">
